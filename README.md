@@ -1,0 +1,29 @@
+# Learning AI by rebuilding its papers
+
+I am working through 103 AI research papers in order, from the first artificial neuron (1943) to today's language models. For each paper I wrote the main idea in code from scratch and explained it in my own words.
+
+Every paper folder has two files:
+
+- **README.md**: the idea, the math with small examples, graphs, and what I found
+- **one notebook (.ipynb)**: the code, already executed, so you can see all results without running it
+
+## How to read this
+
+Start at the top. Each paper mostly needs only the ones before it, so the order is also a course. If you are new, stages 1, 2 and 3 are the base for everything else. After that you can jump to the topic you like.
+
+My experiments are small on purpose, because they have to run on a normal laptop. So I check the **ideas** of the papers, not their big numbers. Every README has a table "What I found". When something did not match the paper, it says so, and numbers from the paper are marked as such.
+
+Several toy tasks were too easy or too hard at first, so I changed their settings after a first try. Most comparisons are only 1 to 4 runs. So read my numbers as pictures of how an idea works, not as proof.
+
+## The papers
+
+I add one or two papers every day. Done so far: 0 of 103.
+
+## Run it yourself
+
+```bash
+pip install numpy scipy matplotlib scikit-learn torch jupyter
+jupyter notebook
+```
+
+Then open any notebook and choose "Run all". The PDFs of the papers are not in this repository. [SOURCES.txt](SOURCES.txt) lists where I downloaded them.
