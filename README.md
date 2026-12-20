@@ -17,7 +17,16 @@ Several toy tasks were too easy or too hard at first, so I changed their setting
 
 ## The papers
 
-I add one or two papers every day. Done so far: 0 of 103.
+I add one or two papers every day. Done so far: 2 of 103.
+
+### Stage 1: Foundations
+
+What is a neural network, and how does it learn?
+
+| # | Paper | Main idea |
+|---|---|---|
+| [001](01-Foundations/001-McCulloch-Pitts-1943) | McCulloch & Pitts (1943) | the first artificial neuron |
+| [002](01-Foundations/002-Rosenblatt-1958) | Rosenblatt (1958) | the perceptron, a network that learns |
 
 ## Run it yourself
 
