@@ -1,3 +1,3 @@
 Where each PDF was downloaded from.
 
-
+01-Foundations/004-Rumelhart-Hinton-Williams-1986/004-Rumelhart-Hinton-Williams-1986-Backpropagation.pdf  <-  https://www.cs.toronto.edu/~hinton/absps/naturebp.pdf
