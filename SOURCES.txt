@@ -1,3 +1,4 @@
 Where each PDF was downloaded from.
 
 01-Foundations/004-Rumelhart-Hinton-Williams-1986/004-Rumelhart-Hinton-Williams-1986-Backpropagation.pdf  <-  https://www.cs.toronto.edu/~hinton/absps/naturebp.pdf
+02-Training-Deep-Networks/006-LeCun-et-al-1998-Efficient-BackProp/006-LeCun-et-al-1998-Efficient-BackProp.pdf  <-  http://yann.lecun.com/exdb/publis/pdf/lecun-98b.pdf

@@ -17,7 +17,7 @@ Several toy tasks were too easy or too hard at first, so I changed their setting
 
 ## The papers
 
-I add one or two papers every day. Done so far: 4 of 103.
+I add one or two papers every day. Done so far: 6 of 103.
 
 ### Stage 1: Foundations
 
@@ -29,6 +29,15 @@ What is a neural network, and how does it learn?
 | [002](01-Foundations/002-Rosenblatt-1958) | Rosenblatt (1958) | the perceptron, a network that learns |
 | [003](01-Foundations/003-Minsky-Papert-1969) | Minsky & Papert (1969) | what a perceptron can never do |
 | [004](01-Foundations/004-Rumelhart-Hinton-Williams-1986) | Rumelhart, Hinton & Williams (1986) | backpropagation |
+| [005](01-Foundations/005-Du-et-al-2022) | Du et al. (2022) | 70 years of perceptrons in one survey |
+
+### Stage 2: Training deep networks
+
+The tricks that make backpropagation work in practice.
+
+| # | Paper | Main idea |
+|---|---|---|
+| [006](02-Training-Deep-Networks/006-LeCun-et-al-1998-Efficient-BackProp) | LeCun, Bottou, Orr & Müller (1998) | how to make backprop work |
 
 ## Run it yourself
 
