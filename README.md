@@ -17,7 +17,7 @@ Several toy tasks were too easy or too hard at first, so I changed their setting
 
 ## The papers
 
-I add one or two papers every day. Done so far: 6 of 103.
+I add one or two papers every day. Done so far: 8 of 103.
 
 ### Stage 1: Foundations
 
@@ -38,6 +38,8 @@ The tricks that make backpropagation work in practice.
 | # | Paper | Main idea |
 |---|---|---|
 | [006](02-Training-Deep-Networks/006-LeCun-et-al-1998-Efficient-BackProp) | LeCun, Bottou, Orr & Müller (1998) | how to make backprop work |
+| [007](02-Training-Deep-Networks/007-Glorot-Bengio-2010-Difficulty-Training-Deep-FF) | Glorot & Bengio (2010) | Xavier initialization |
+| [008](02-Training-Deep-Networks/008-Sutskever-et-al-2013-Initialization-and-Momentum) | Sutskever, Martens, Dahl & Hinton (2013) | momentum |
 
 ## Run it yourself
 
